@@ -1,0 +1,2510 @@
+{
+  "format": "KanicraftTextureAtlas",
+  "version": 2,
+  "tileSize": 16,
+  "columns": 16,
+  "rows": 23,
+  "count": 357,
+  "image": "texture_atlas_012.png",
+  "tiles": {
+    "acacia_log": {
+      "file": "acacia_log.png",
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "acacia_planks": {
+      "file": "acacia_planks.png",
+      "x": 16,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "anvil": {
+      "file": "anvil.png",
+      "x": 32,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "beacon": {
+      "file": "beacon.png",
+      "x": 48,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "bedrock": {
+      "file": "bedrock.png",
+      "x": 64,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "birch_leaves": {
+      "file": "birch_leaves.png",
+      "x": 80,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "birch_log": {
+      "file": "birch_log.png",
+      "x": 96,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "birch_planks": {
+      "file": "birch_planks.png",
+      "x": 112,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "black_terracotta": {
+      "file": "black_terracotta.png",
+      "x": 128,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "black_wool": {
+      "file": "black_wool.png",
+      "x": 144,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "blue_terracotta": {
+      "file": "blue_terracotta.png",
+      "x": 160,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "blue_wool": {
+      "file": "blue_wool.png",
+      "x": 176,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "bookshelf": {
+      "file": "bookshelf.png",
+      "x": 192,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "bookshelf_spines": {
+      "file": "bookshelf_spines.png",
+      "x": 208,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "brick": {
+      "file": "brick.png",
+      "x": 224,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "bricks_nether": {
+      "file": "bricks_nether.png",
+      "x": 240,
+      "y": 0,
+      "width": 16,
+      "height": 16
+    },
+    "cactus": {
+      "file": "cactus.png",
+      "x": 0,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "cake": {
+      "file": "cake.png",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "carrot_bush": {
+      "file": "carrot_bush.png",
+      "x": 32,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "chest": {
+      "file": "chest.png",
+      "x": 48,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "chiseled_stone_bricks": {
+      "file": "chiseled_stone_bricks.png",
+      "x": 64,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "clay": {
+      "file": "clay.png",
+      "x": 80,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "coal": {
+      "file": "coal.png",
+      "x": 96,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "coal_ore": {
+      "file": "coal_ore.png",
+      "x": 112,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "coarse_dirt": {
+      "file": "coarse_dirt.png",
+      "x": 128,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "cobblestone": {
+      "file": "cobblestone.png",
+      "x": 144,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "cobblestone_side": {
+      "file": "cobblestone_side.png",
+      "x": 160,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "cobblestone_top": {
+      "file": "cobblestone_top.png",
+      "x": 176,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "command_block": {
+      "file": "command_block.png",
+      "x": 192,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "command_block_142": {
+      "file": "command_block_142.png",
+      "x": 208,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "copper_block": {
+      "file": "copper_block.png",
+      "x": 224,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "copper_ore": {
+      "file": "copper_ore.png",
+      "x": 240,
+      "y": 16,
+      "width": 16,
+      "height": 16
+    },
+    "cracked_stone_bricks": {
+      "file": "cracked_stone_bricks.png",
+      "x": 0,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "crafting_table": {
+      "file": "crafting_table.png",
+      "x": 16,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "cyan_wool": {
+      "file": "cyan_wool.png",
+      "x": 32,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "dandelion": {
+      "file": "dandelion.png",
+      "x": 48,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "diamond_block": {
+      "file": "diamond_block.png",
+      "x": 64,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "diamond_ore": {
+      "file": "diamond_ore.png",
+      "x": 80,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "dirt": {
+      "file": "dirt.png",
+      "x": 96,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "emerald_block": {
+      "file": "emerald_block.png",
+      "x": 112,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "emerald_ore": {
+      "file": "emerald_ore.png",
+      "x": 128,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "end_bricks": {
+      "file": "end_bricks.png",
+      "x": 144,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "end_stone": {
+      "file": "end_stone.png",
+      "x": 160,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "end_stone_side": {
+      "file": "end_stone_side.png",
+      "x": 176,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "end_stone_top": {
+      "file": "end_stone_top.png",
+      "x": 192,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "farmland": {
+      "file": "farmland.png",
+      "x": 208,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "farmland_wet": {
+      "file": "farmland_wet.png",
+      "x": 224,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "fence_gate": {
+      "file": "fence_gate.png",
+      "x": 240,
+      "y": 32,
+      "width": 16,
+      "height": 16
+    },
+    "fern": {
+      "file": "fern.png",
+      "x": 0,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "flower_pot": {
+      "file": "flower_pot.png",
+      "x": 16,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "furnace": {
+      "file": "furnace.png",
+      "x": 32,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "glass": {
+      "file": "glass.png",
+      "x": 48,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "glowstone": {
+      "file": "glowstone.png",
+      "x": 64,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "gold": {
+      "file": "gold.png",
+      "x": 80,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "gold_block": {
+      "file": "gold_block.png",
+      "x": 96,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "gold_ore": {
+      "file": "gold_ore.png",
+      "x": 112,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "golden_rail": {
+      "file": "golden_rail.png",
+      "x": 128,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "grass": {
+      "file": "grass.png",
+      "x": 144,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "grass_plant": {
+      "file": "grass_plant.png",
+      "x": 160,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "grass_side": {
+      "file": "grass_side.png",
+      "x": 176,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "grass_top": {
+      "file": "grass_top.png",
+      "x": 192,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "gravel": {
+      "file": "gravel.png",
+      "x": 208,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "green_terracotta": {
+      "file": "green_terracotta.png",
+      "x": 224,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "green_wool": {
+      "file": "green_wool.png",
+      "x": 240,
+      "y": 48,
+      "width": 16,
+      "height": 16
+    },
+    "hardened_clay": {
+      "file": "hardened_clay.png",
+      "x": 0,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "ice": {
+      "file": "ice.png",
+      "x": 16,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "ice_side": {
+      "file": "ice_side.png",
+      "x": 32,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "ice_top": {
+      "file": "ice_top.png",
+      "x": 48,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "iron": {
+      "file": "iron.png",
+      "x": 64,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "iron_bars": {
+      "file": "iron_bars.png",
+      "x": 80,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "iron_block": {
+      "file": "iron_block.png",
+      "x": 96,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "iron_door": {
+      "file": "iron_door.png",
+      "x": 112,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "iron_ore": {
+      "file": "iron_ore.png",
+      "x": 128,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "item_apple": {
+      "file": "item_apple.png",
+      "x": 144,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "item_arrow": {
+      "file": "item_arrow.png",
+      "x": 160,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "item_bat_spawn_egg": {
+      "file": "item_bat_spawn_egg.png",
+      "x": 176,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "item_bed_item": {
+      "file": "item_bed_item.png",
+      "x": 192,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "item_blaze_powder": {
+      "file": "item_blaze_powder.png",
+      "x": 208,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "item_blaze_rod": {
+      "file": "item_blaze_rod.png",
+      "x": 224,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "item_blaze_spawn_egg": {
+      "file": "item_blaze_spawn_egg.png",
+      "x": 240,
+      "y": 64,
+      "width": 16,
+      "height": 16
+    },
+    "item_boat": {
+      "file": "item_boat.png",
+      "x": 0,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_bone": {
+      "file": "item_bone.png",
+      "x": 16,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_book": {
+      "file": "item_book.png",
+      "x": 32,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_boots_chainmail": {
+      "file": "item_boots_chainmail.png",
+      "x": 48,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_boots_diamond": {
+      "file": "item_boots_diamond.png",
+      "x": 64,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_boots_gold": {
+      "file": "item_boots_gold.png",
+      "x": 80,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_boots_iron": {
+      "file": "item_boots_iron.png",
+      "x": 96,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_boots_leather": {
+      "file": "item_boots_leather.png",
+      "x": 112,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_bow": {
+      "file": "item_bow.png",
+      "x": 128,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_bowl": {
+      "file": "item_bowl.png",
+      "x": 144,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_bread": {
+      "file": "item_bread.png",
+      "x": 160,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_brick_item": {
+      "file": "item_brick_item.png",
+      "x": 176,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_bucket": {
+      "file": "item_bucket.png",
+      "x": 192,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_bucket_milk": {
+      "file": "item_bucket_milk.png",
+      "x": 208,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_cake_item": {
+      "file": "item_cake_item.png",
+      "x": 224,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_carrot": {
+      "file": "item_carrot.png",
+      "x": 240,
+      "y": 80,
+      "width": 16,
+      "height": 16
+    },
+    "item_carrot_on_a_stick": {
+      "file": "item_carrot_on_a_stick.png",
+      "x": 0,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_chestplate_chainmail": {
+      "file": "item_chestplate_chainmail.png",
+      "x": 16,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_chestplate_diamond": {
+      "file": "item_chestplate_diamond.png",
+      "x": 32,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_chestplate_gold": {
+      "file": "item_chestplate_gold.png",
+      "x": 48,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_chestplate_iron": {
+      "file": "item_chestplate_iron.png",
+      "x": 64,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_chestplate_leather": {
+      "file": "item_chestplate_leather.png",
+      "x": 80,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_clay_ball": {
+      "file": "item_clay_ball.png",
+      "x": 96,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_clock": {
+      "file": "item_clock.png",
+      "x": 112,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_coal_item": {
+      "file": "item_coal_item.png",
+      "x": 128,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_compass": {
+      "file": "item_compass.png",
+      "x": 144,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_cooked_bear": {
+      "file": "item_cooked_bear.png",
+      "x": 160,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_cooked_beef": {
+      "file": "item_cooked_beef.png",
+      "x": 176,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_cooked_chicken": {
+      "file": "item_cooked_chicken.png",
+      "x": 192,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_cooked_cod": {
+      "file": "item_cooked_cod.png",
+      "x": 208,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_cooked_mutton": {
+      "file": "item_cooked_mutton.png",
+      "x": 224,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_cooked_porkchop": {
+      "file": "item_cooked_porkchop.png",
+      "x": 240,
+      "y": 96,
+      "width": 16,
+      "height": 16
+    },
+    "item_cooked_rabbit": {
+      "file": "item_cooked_rabbit.png",
+      "x": 0,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_cooked_salmon": {
+      "file": "item_cooked_salmon.png",
+      "x": 16,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_cookie": {
+      "file": "item_cookie.png",
+      "x": 32,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_copper_ingot": {
+      "file": "item_copper_ingot.png",
+      "x": 48,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_copper_ore": {
+      "file": "item_copper_ore.png",
+      "x": 64,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_cow_spawn_egg": {
+      "file": "item_cow_spawn_egg.png",
+      "x": 80,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_creeper_spawn_egg": {
+      "file": "item_creeper_spawn_egg.png",
+      "x": 96,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_diamond": {
+      "file": "item_diamond.png",
+      "x": 112,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_diamond_axe": {
+      "file": "item_diamond_axe.png",
+      "x": 128,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_diamond_hoe": {
+      "file": "item_diamond_hoe.png",
+      "x": 144,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_diamond_pickaxe": {
+      "file": "item_diamond_pickaxe.png",
+      "x": 160,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_diamond_shovel": {
+      "file": "item_diamond_shovel.png",
+      "x": 176,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_diamond_sword": {
+      "file": "item_diamond_sword.png",
+      "x": 192,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_door_item": {
+      "file": "item_door_item.png",
+      "x": 208,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_drowned_spawn_egg": {
+      "file": "item_drowned_spawn_egg.png",
+      "x": 224,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_egg": {
+      "file": "item_egg.png",
+      "x": 240,
+      "y": 112,
+      "width": 16,
+      "height": 16
+    },
+    "item_emerald": {
+      "file": "item_emerald.png",
+      "x": 0,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_enchanted_book": {
+      "file": "item_enchanted_book.png",
+      "x": 16,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_ender_pearl": {
+      "file": "item_ender_pearl.png",
+      "x": 32,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_enderman_spawn_egg": {
+      "file": "item_enderman_spawn_egg.png",
+      "x": 48,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_feather": {
+      "file": "item_feather.png",
+      "x": 64,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_fence": {
+      "file": "item_fence.png",
+      "x": 80,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_fishing_rod": {
+      "file": "item_fishing_rod.png",
+      "x": 96,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_flint": {
+      "file": "item_flint.png",
+      "x": 112,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_flint_and_steel": {
+      "file": "item_flint_and_steel.png",
+      "x": 128,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_flower_petal": {
+      "file": "item_flower_petal.png",
+      "x": 144,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_frame": {
+      "file": "item_frame.png",
+      "x": 160,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_ghast_spawn_egg": {
+      "file": "item_ghast_spawn_egg.png",
+      "x": 176,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_ghast_tear": {
+      "file": "item_ghast_tear.png",
+      "x": 192,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_glass_bottle": {
+      "file": "item_glass_bottle.png",
+      "x": 208,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_glowstone_dust": {
+      "file": "item_glowstone_dust.png",
+      "x": 224,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_gold_ingot": {
+      "file": "item_gold_ingot.png",
+      "x": 240,
+      "y": 128,
+      "width": 16,
+      "height": 16
+    },
+    "item_golden_apple": {
+      "file": "item_golden_apple.png",
+      "x": 0,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_golden_axe": {
+      "file": "item_golden_axe.png",
+      "x": 16,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_golden_hoe": {
+      "file": "item_golden_hoe.png",
+      "x": 32,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_golden_pickaxe": {
+      "file": "item_golden_pickaxe.png",
+      "x": 48,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_golden_shovel": {
+      "file": "item_golden_shovel.png",
+      "x": 64,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_golden_sword": {
+      "file": "item_golden_sword.png",
+      "x": 80,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_guardian_spawn_egg": {
+      "file": "item_guardian_spawn_egg.png",
+      "x": 96,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_gunpowder": {
+      "file": "item_gunpowder.png",
+      "x": 112,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_helmet_chainmail": {
+      "file": "item_helmet_chainmail.png",
+      "x": 128,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_helmet_diamond": {
+      "file": "item_helmet_diamond.png",
+      "x": 144,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_helmet_gold": {
+      "file": "item_helmet_gold.png",
+      "x": 160,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_helmet_iron": {
+      "file": "item_helmet_iron.png",
+      "x": 176,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_helmet_leather": {
+      "file": "item_helmet_leather.png",
+      "x": 192,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_herb": {
+      "file": "item_herb.png",
+      "x": 208,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_holy_sword": {
+      "file": "item_holy_sword.png",
+      "x": 224,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_horse_armor": {
+      "file": "item_horse_armor.png",
+      "x": 240,
+      "y": 144,
+      "width": 16,
+      "height": 16
+    },
+    "item_iron_axe": {
+      "file": "item_iron_axe.png",
+      "x": 0,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_iron_bars": {
+      "file": "item_iron_bars.png",
+      "x": 16,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_iron_door": {
+      "file": "item_iron_door.png",
+      "x": 32,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_iron_hoe": {
+      "file": "item_iron_hoe.png",
+      "x": 48,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_iron_ingot": {
+      "file": "item_iron_ingot.png",
+      "x": 64,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_iron_pickaxe": {
+      "file": "item_iron_pickaxe.png",
+      "x": 80,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_iron_shovel": {
+      "file": "item_iron_shovel.png",
+      "x": 96,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_iron_sword": {
+      "file": "item_iron_sword.png",
+      "x": 112,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_jungle_door": {
+      "file": "item_jungle_door.png",
+      "x": 128,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_jungle_planks": {
+      "file": "item_jungle_planks.png",
+      "x": 144,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_kuzu_door": {
+      "file": "item_kuzu_door.png",
+      "x": 160,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_kuzu_planks": {
+      "file": "item_kuzu_planks.png",
+      "x": 176,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_kuzu_powder": {
+      "file": "item_kuzu_powder.png",
+      "x": 192,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_kuzumochi": {
+      "file": "item_kuzumochi.png",
+      "x": 208,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_lapis": {
+      "file": "item_lapis.png",
+      "x": 224,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_lead": {
+      "file": "item_lead.png",
+      "x": 240,
+      "y": 160,
+      "width": 16,
+      "height": 16
+    },
+    "item_leather": {
+      "file": "item_leather.png",
+      "x": 0,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_leggings_chainmail": {
+      "file": "item_leggings_chainmail.png",
+      "x": 16,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_leggings_diamond": {
+      "file": "item_leggings_diamond.png",
+      "x": 32,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_leggings_gold": {
+      "file": "item_leggings_gold.png",
+      "x": 48,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_leggings_iron": {
+      "file": "item_leggings_iron.png",
+      "x": 64,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_leggings_leather": {
+      "file": "item_leggings_leather.png",
+      "x": 80,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_lever": {
+      "file": "item_lever.png",
+      "x": 96,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_magma_cream": {
+      "file": "item_magma_cream.png",
+      "x": 112,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_magma_cube_spawn_egg": {
+      "file": "item_magma_cube_spawn_egg.png",
+      "x": 128,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_map": {
+      "file": "item_map.png",
+      "x": 144,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_minecart": {
+      "file": "item_minecart.png",
+      "x": 160,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_minecart_chest": {
+      "file": "item_minecart_chest.png",
+      "x": 176,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_minecart_furnace": {
+      "file": "item_minecart_furnace.png",
+      "x": 192,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_music_disc": {
+      "file": "item_music_disc.png",
+      "x": 208,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_name_tag": {
+      "file": "item_name_tag.png",
+      "x": 224,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_nether_brick_item": {
+      "file": "item_nether_brick_item.png",
+      "x": 240,
+      "y": 176,
+      "width": 16,
+      "height": 16
+    },
+    "item_nether_star": {
+      "file": "item_nether_star.png",
+      "x": 0,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_nether_wart": {
+      "file": "item_nether_wart.png",
+      "x": 16,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_oak_door": {
+      "file": "item_oak_door.png",
+      "x": 32,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_oak_planks": {
+      "file": "item_oak_planks.png",
+      "x": 48,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_painting": {
+      "file": "item_painting.png",
+      "x": 64,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_paper": {
+      "file": "item_paper.png",
+      "x": 80,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_pig_spawn_egg": {
+      "file": "item_pig_spawn_egg.png",
+      "x": 96,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_potato": {
+      "file": "item_potato.png",
+      "x": 112,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_potion": {
+      "file": "item_potion.png",
+      "x": 128,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_prismarine_crystals": {
+      "file": "item_prismarine_crystals.png",
+      "x": 144,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_prismarine_shard": {
+      "file": "item_prismarine_shard.png",
+      "x": 160,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_pumpkin_seeds": {
+      "file": "item_pumpkin_seeds.png",
+      "x": 176,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_quartz_item": {
+      "file": "item_quartz_item.png",
+      "x": 192,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_rail_item": {
+      "file": "item_rail_item.png",
+      "x": 208,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_raw_bear": {
+      "file": "item_raw_bear.png",
+      "x": 224,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_raw_beef": {
+      "file": "item_raw_beef.png",
+      "x": 240,
+      "y": 192,
+      "width": 16,
+      "height": 16
+    },
+    "item_raw_chicken": {
+      "file": "item_raw_chicken.png",
+      "x": 0,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_raw_cod": {
+      "file": "item_raw_cod.png",
+      "x": 16,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_raw_mutton": {
+      "file": "item_raw_mutton.png",
+      "x": 32,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_raw_porkchop": {
+      "file": "item_raw_porkchop.png",
+      "x": 48,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_raw_rabbit": {
+      "file": "item_raw_rabbit.png",
+      "x": 64,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_raw_salmon": {
+      "file": "item_raw_salmon.png",
+      "x": 80,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_record_13": {
+      "file": "item_record_13.png",
+      "x": 96,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_record_cat": {
+      "file": "item_record_cat.png",
+      "x": 112,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_redstone_dust": {
+      "file": "item_redstone_dust.png",
+      "x": 128,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_redstone_torch": {
+      "file": "item_redstone_torch.png",
+      "x": 144,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_reeds": {
+      "file": "item_reeds.png",
+      "x": 160,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_rotten_flesh": {
+      "file": "item_rotten_flesh.png",
+      "x": 176,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_saddle": {
+      "file": "item_saddle.png",
+      "x": 192,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_shears": {
+      "file": "item_shears.png",
+      "x": 208,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_sheep_spawn_egg": {
+      "file": "item_sheep_spawn_egg.png",
+      "x": 224,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_sign": {
+      "file": "item_sign.png",
+      "x": 240,
+      "y": 208,
+      "width": 16,
+      "height": 16
+    },
+    "item_skeleton_spawn_egg": {
+      "file": "item_skeleton_spawn_egg.png",
+      "x": 0,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_slimeball": {
+      "file": "item_slimeball.png",
+      "x": 16,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_snowball": {
+      "file": "item_snowball.png",
+      "x": 32,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_spider_spawn_egg": {
+      "file": "item_spider_spawn_egg.png",
+      "x": 48,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stick": {
+      "file": "item_stick.png",
+      "x": 64,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_axe": {
+      "file": "item_stone_axe.png",
+      "x": 80,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_button": {
+      "file": "item_stone_button.png",
+      "x": 96,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_hoe": {
+      "file": "item_stone_hoe.png",
+      "x": 112,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_pickaxe": {
+      "file": "item_stone_pickaxe.png",
+      "x": 128,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_pressure_plate": {
+      "file": "item_stone_pressure_plate.png",
+      "x": 144,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_shovel": {
+      "file": "item_stone_shovel.png",
+      "x": 160,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_slab": {
+      "file": "item_stone_slab.png",
+      "x": 176,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_stairs": {
+      "file": "item_stone_stairs.png",
+      "x": 192,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_stone_sword": {
+      "file": "item_stone_sword.png",
+      "x": 208,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_string": {
+      "file": "item_string.png",
+      "x": 224,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_sugar_cane": {
+      "file": "item_sugar_cane.png",
+      "x": 240,
+      "y": 224,
+      "width": 16,
+      "height": 16
+    },
+    "item_sweet_berries": {
+      "file": "item_sweet_berries.png",
+      "x": 0,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_tnt_item": {
+      "file": "item_tnt_item.png",
+      "x": 16,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_torch_item": {
+      "file": "item_torch_item.png",
+      "x": 32,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_trapdoor": {
+      "file": "item_trapdoor.png",
+      "x": 48,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_troll_spawn_egg": {
+      "file": "item_troll_spawn_egg.png",
+      "x": 64,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_water_bucket": {
+      "file": "item_water_bucket.png",
+      "x": 80,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wheat": {
+      "file": "item_wheat.png",
+      "x": 96,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wheat_seeds": {
+      "file": "item_wheat_seeds.png",
+      "x": 112,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_witch_spawn_egg": {
+      "file": "item_witch_spawn_egg.png",
+      "x": 128,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wither_skeleton_spawn_egg": {
+      "file": "item_wither_skeleton_spawn_egg.png",
+      "x": 144,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wither_skull": {
+      "file": "item_wither_skull.png",
+      "x": 160,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wither_spawn_egg": {
+      "file": "item_wither_spawn_egg.png",
+      "x": 176,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wood_button": {
+      "file": "item_wood_button.png",
+      "x": 192,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wooden_axe": {
+      "file": "item_wooden_axe.png",
+      "x": 208,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wooden_door": {
+      "file": "item_wooden_door.png",
+      "x": 224,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wooden_hoe": {
+      "file": "item_wooden_hoe.png",
+      "x": 240,
+      "y": 240,
+      "width": 16,
+      "height": 16
+    },
+    "item_wooden_pickaxe": {
+      "file": "item_wooden_pickaxe.png",
+      "x": 0,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "item_wooden_pressure_plate": {
+      "file": "item_wooden_pressure_plate.png",
+      "x": 16,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "item_wooden_shovel": {
+      "file": "item_wooden_shovel.png",
+      "x": 32,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "item_wooden_sword": {
+      "file": "item_wooden_sword.png",
+      "x": 48,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "item_zombie_spawn_egg": {
+      "file": "item_zombie_spawn_egg.png",
+      "x": 64,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "item_zombie_villager_spawn_egg": {
+      "file": "item_zombie_villager_spawn_egg.png",
+      "x": 80,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "jack_o_lantern": {
+      "file": "jack_o_lantern.png",
+      "x": 96,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "jukebox": {
+      "file": "jukebox.png",
+      "x": 112,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "jungle_fence": {
+      "file": "jungle_fence.png",
+      "x": 128,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "jungle_leaves": {
+      "file": "jungle_leaves.png",
+      "x": 144,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "jungle_log": {
+      "file": "jungle_log.png",
+      "x": 160,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "jungle_planks": {
+      "file": "jungle_planks.png",
+      "x": 176,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "kuzu_fence": {
+      "file": "kuzu_fence.png",
+      "x": 192,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "kuzu_log": {
+      "file": "kuzu_log.png",
+      "x": 208,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "kuzu_planks": {
+      "file": "kuzu_planks.png",
+      "x": 224,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "ladder": {
+      "file": "ladder.png",
+      "x": 240,
+      "y": 256,
+      "width": 16,
+      "height": 16
+    },
+    "lapis_block": {
+      "file": "lapis_block.png",
+      "x": 0,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "lapis_ore": {
+      "file": "lapis_ore.png",
+      "x": 16,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "lava": {
+      "file": "lava.png",
+      "x": 32,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "leaves": {
+      "file": "leaves.png",
+      "x": 48,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "log_side": {
+      "file": "log_side.png",
+      "x": 64,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "log_top": {
+      "file": "log_top.png",
+      "x": 80,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "magenta_wool": {
+      "file": "magenta_wool.png",
+      "x": 96,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "melon": {
+      "file": "melon.png",
+      "x": 112,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "mossy_cobblestone": {
+      "file": "mossy_cobblestone.png",
+      "x": 128,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "mossy_cobblestone_side": {
+      "file": "mossy_cobblestone_side.png",
+      "x": 144,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "mossy_cobblestone_top": {
+      "file": "mossy_cobblestone_top.png",
+      "x": 160,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "mossy_stone_bricks": {
+      "file": "mossy_stone_bricks.png",
+      "x": 176,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "mushroom_brown": {
+      "file": "mushroom_brown.png",
+      "x": 192,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "mushroom_red": {
+      "file": "mushroom_red.png",
+      "x": 208,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "mycelium": {
+      "file": "mycelium.png",
+      "x": 224,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "nether_brick": {
+      "file": "nether_brick.png",
+      "x": 240,
+      "y": 272,
+      "width": 16,
+      "height": 16
+    },
+    "nether_brick_side": {
+      "file": "nether_brick_side.png",
+      "x": 0,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "nether_brick_top": {
+      "file": "nether_brick_top.png",
+      "x": 16,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "nether_portal": {
+      "file": "nether_portal.png",
+      "x": 32,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "nether_quartz_ore": {
+      "file": "nether_quartz_ore.png",
+      "x": 48,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "netherrack": {
+      "file": "netherrack.png",
+      "x": 64,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "netherrack_side": {
+      "file": "netherrack_side.png",
+      "x": 80,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "netherrack_top": {
+      "file": "netherrack_top.png",
+      "x": 96,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "noteblock": {
+      "file": "noteblock.png",
+      "x": 112,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "oak_fence": {
+      "file": "oak_fence.png",
+      "x": 128,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "oak_planks": {
+      "file": "oak_planks.png",
+      "x": 144,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "obsidian": {
+      "file": "obsidian.png",
+      "x": 160,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "obsidian_side": {
+      "file": "obsidian_side.png",
+      "x": 176,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "obsidian_top": {
+      "file": "obsidian_top.png",
+      "x": 192,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "orange_terracotta": {
+      "file": "orange_terracotta.png",
+      "x": 208,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "orange_wool": {
+      "file": "orange_wool.png",
+      "x": 224,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "packed_ice": {
+      "file": "packed_ice.png",
+      "x": 240,
+      "y": 288,
+      "width": 16,
+      "height": 16
+    },
+    "pink_terracotta": {
+      "file": "pink_terracotta.png",
+      "x": 0,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "pink_wool": {
+      "file": "pink_wool.png",
+      "x": 16,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "planks": {
+      "file": "planks.png",
+      "x": 32,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "podzol": {
+      "file": "podzol.png",
+      "x": 48,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "potato_bush": {
+      "file": "potato_bush.png",
+      "x": 64,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "prismarine": {
+      "file": "prismarine.png",
+      "x": 80,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "prismarine_side": {
+      "file": "prismarine_side.png",
+      "x": 96,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "prismarine_top": {
+      "file": "prismarine_top.png",
+      "x": 112,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "pumpkin": {
+      "file": "pumpkin.png",
+      "x": 128,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "pumpkin_side": {
+      "file": "pumpkin_side.png",
+      "x": 144,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "purple_terracotta": {
+      "file": "purple_terracotta.png",
+      "x": 160,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "purple_wool": {
+      "file": "purple_wool.png",
+      "x": 176,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "purpur": {
+      "file": "purpur.png",
+      "x": 192,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "purpur_pillar": {
+      "file": "purpur_pillar.png",
+      "x": 208,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "purpur_side": {
+      "file": "purpur_side.png",
+      "x": 224,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "purpur_top": {
+      "file": "purpur_top.png",
+      "x": 240,
+      "y": 304,
+      "width": 16,
+      "height": 16
+    },
+    "quartz_block": {
+      "file": "quartz_block.png",
+      "x": 0,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "quartz_block_side": {
+      "file": "quartz_block_side.png",
+      "x": 16,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "quartz_block_top": {
+      "file": "quartz_block_top.png",
+      "x": 32,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "quartz_pillar": {
+      "file": "quartz_pillar.png",
+      "x": 48,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "rail": {
+      "file": "rail.png",
+      "x": 64,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "red_sand": {
+      "file": "red_sand.png",
+      "x": 80,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "red_wool": {
+      "file": "red_wool.png",
+      "x": 96,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "redstone_block": {
+      "file": "redstone_block.png",
+      "x": 112,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "redstone_ore": {
+      "file": "redstone_ore.png",
+      "x": 128,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "rose": {
+      "file": "rose.png",
+      "x": 144,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "sand": {
+      "file": "sand.png",
+      "x": 160,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "sand_side": {
+      "file": "sand_side.png",
+      "x": 176,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "sand_top": {
+      "file": "sand_top.png",
+      "x": 192,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "sea_lantern": {
+      "file": "sea_lantern.png",
+      "x": 208,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "snow": {
+      "file": "snow.png",
+      "x": 224,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "snow_side": {
+      "file": "snow_side.png",
+      "x": 240,
+      "y": 320,
+      "width": 16,
+      "height": 16
+    },
+    "snow_top": {
+      "file": "snow_top.png",
+      "x": 0,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "soul_sand": {
+      "file": "soul_sand.png",
+      "x": 16,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "spawn_anchor": {
+      "file": "spawn_anchor.png",
+      "x": 32,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "spruce_leaves": {
+      "file": "spruce_leaves.png",
+      "x": 48,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "spruce_log": {
+      "file": "spruce_log.png",
+      "x": 64,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "spruce_planks": {
+      "file": "spruce_planks.png",
+      "x": 80,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "stone": {
+      "file": "stone.png",
+      "x": 96,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "stone_bricks": {
+      "file": "stone_bricks.png",
+      "x": 112,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "stone_bricks_side": {
+      "file": "stone_bricks_side.png",
+      "x": 128,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "stone_bricks_top": {
+      "file": "stone_bricks_top.png",
+      "x": 144,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "tnt_side": {
+      "file": "tnt_side.png",
+      "x": 160,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "torch": {
+      "file": "torch.png",
+      "x": 176,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "trapdoor": {
+      "file": "trapdoor.png",
+      "x": 192,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "water": {
+      "file": "water.png",
+      "x": 208,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "web": {
+      "file": "web.png",
+      "x": 224,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "white_terracotta": {
+      "file": "white_terracotta.png",
+      "x": 240,
+      "y": 336,
+      "width": 16,
+      "height": 16
+    },
+    "white_wool": {
+      "file": "white_wool.png",
+      "x": 0,
+      "y": 352,
+      "width": 16,
+      "height": 16
+    },
+    "wither_skull": {
+      "file": "wither_skull.png",
+      "x": 16,
+      "y": 352,
+      "width": 16,
+      "height": 16
+    },
+    "wood": {
+      "file": "wood.png",
+      "x": 32,
+      "y": 352,
+      "width": 16,
+      "height": 16
+    },
+    "wooden_door": {
+      "file": "wooden_door.png",
+      "x": 48,
+      "y": 352,
+      "width": 16,
+      "height": 16
+    },
+    "yellow_wool": {
+      "file": "yellow_wool.png",
+      "x": 64,
+      "y": 352,
+      "width": 16,
+      "height": 16
+    }
+  }
+}

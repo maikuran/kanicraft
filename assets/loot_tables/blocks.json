@@ -1,0 +1,123 @@
+{
+  "grass": [
+    [
+      "dirt",
+      1,
+      1
+    ]
+  ],
+  "dirt": [
+    [
+      "dirt",
+      1,
+      1
+    ]
+  ],
+  "stone": [
+    [
+      "cobblestone",
+      1,
+      1
+    ]
+  ],
+  "coal": [
+    [
+      "coal",
+      1,
+      1
+    ]
+  ],
+  "iron": [
+    [
+      "iron_ore",
+      1,
+      1
+    ]
+  ],
+  "gold": [
+    [
+      "gold_ore",
+      1,
+      1
+    ]
+  ],
+  "diamond_ore": [
+    [
+      "diamond",
+      1,
+      1
+    ]
+  ],
+  "lapis_ore": [
+    [
+      "lapis_lazuli",
+      4,
+      8
+    ]
+  ],
+  "redstone_ore": [
+    [
+      "redstone",
+      4,
+      5
+    ]
+  ],
+  "leaves": [
+    [
+      "stick",
+      0,
+      2
+    ]
+  ],
+  "grass_plant": [
+    [
+      "wheat_seeds",
+      0,
+      1
+    ]
+  ],
+  "fern": [
+    [
+      "wheat_seeds",
+      0,
+      1
+    ]
+  ],
+  "dandelion": [
+    [
+      "dandelion",
+      1,
+      1
+    ]
+  ],
+  "rose": [
+    [
+      "rose",
+      1,
+      1
+    ]
+  ],
+  "glass": [],
+  "bedrock": [],
+  "kudzu": [
+    [
+      "kudzu",
+      1,
+      2
+    ]
+  ],
+  "sweet_flag": [
+    [
+      "sweet_flag",
+      1,
+      1
+    ]
+  ],
+  "gravel": [
+    [
+      "flint",
+      0,
+      1
+    ]
+  ]
+}

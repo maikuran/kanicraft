@@ -1,0 +1,14 @@
+{
+  "name": "kanicraft-lan-host",
+  "version": "0.3.10",
+  "private": true,
+  "description": "Kanicraft Sound update browser voxel sandbox and LAN world state host",
+  "scripts": {
+    "start": "node web-server.mjs",
+    "web": "node web-server.mjs",
+    "lan": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "arrow": [
+    {
+      "flint": 1,
+      "stick": 1,
+      "feather": 1
+    },
+    {
+      "arrow": 4
+    }
+  ],
+  "book": [
+    {
+      "paper": 3,
+      "leather": 1
+    },
+    {
+      "book": 1
+    }
+  ],
+  "bookshelf": [
+    {
+      "book": 3,
+      "tag:planks": 6
+    },
+    {
+      "bookshelf": 1
+    }
+  ],
+  "bow": [
+    {
+      "stick": 3,
+      "string": 3
+    },
+    {
+      "bow": 1
+    }
+  ],
+  "bowl": [
+    {
+      "tag:planks": 3
+    },
+    {
+      "bowl": 4
+    }
+  ],
+  "bread": [
+    {
+      "wheat": 3
+    },
+    {
+      "bread": 1
+    }
+  ],
+  "bucket": [
+    {
+      "iron_ingot": 3
+    },
+    {
+      "bucket": 1
+    }
+  ],
+  "button": [
+    {
+      "stone": 1
+    },
+    {
+      "stone_button": 1
+    }
+  ],
+  "clock": [
+    {
+      "gold_ingot": 4,
+      "redstone": 1
+    },
+    {
+      "clock": 1
+    }
+  ],
+  "compass": [
+    {
+      "iron_ingot": 4,
+      "redstone": 1
+    },
+    {
+      "compass": 1
+    }
+  ],
+  "crafting_table": [
+    {
+      "tag:planks": 4
+    },
+    {
+      "crafting_table": 1
+    }
+  ],
+  "detector_rail": [
+    {
+      "iron_ingot": 6,
+      "stone_pressure_plate": 1,
+      "redstone": 1
+    },
+    {
+      "detector_rail": 6
+    }
+  ],
+  "diamond_axe": [
+    {
+      "diamond": 3,
+      "stick": 2
+    },
+    {
+      "diamond_axe": 1
+    }
+  ],
+  "diamond_boots": [
+    {
+      "diamond": 4
+    },
+    {
+      "diamond_boots": 1
+    }
+  ],
+  "diamond_chestplate": [
+    {
+      "diamond": 8
+    },
+    {
+      "diamond_chestplate": 1
+    }
+  ],
+  "diamond_helmet": [
+    {
+      "diamond": 5
+    },
+    {
+      "diamond_helmet": 1
+    }
+  ],
+  "diamond_hoe": [
+    {
+      "diamond": 2,
+      "stick": 2
+    },
+    {
+      "diamond_hoe": 1
+    }
+  ],
+  "diamond_leggings": [
+    {
+      "diamond": 7
+    },
+    {
+      "diamond_leggings": 1
+    }
+  ],
+  "diamond_pickaxe": [
+    {
+      "diamond": 3,
+      "stick": 2
+    },
+    {
+      "diamond_pickaxe": 1
+    }
+  ],
+  "diamond_shovel": [
+    {
+      "diamond": 1,
+      "stick": 2
+    },
+    {
+      "diamond_shovel": 1
+    }
+  ],
+  "diamond_sword": [
+    {
+      "diamond": 2,
+      "stick": 1
+    },
+    {
+      "diamond_sword": 1
+    }
+  ],
+  "fence": [
+    {
+      "stick": 6
+    },
+    {
+      "fence": 2
+    }
+  ],
+  "fishing_rod": [
+    {
+      "stick": 3,
+      "string": 2
+    },
+    {
+      "fishing_rod": 1
+    }
+  ],
+  "flint_and_steel": [
+    {
+      "iron_ingot": 1,
+      "flint": 1
+    },
+    {
+      "flint_and_steel": 1
+    }
+  ],
+  "furnace_minecart": [
+    {
+      "furnace": 1,
+      "minecart": 1
+    },
+    {
+      "minecart_furnace": 1
+    }
+  ],
+  "glass_pane": [
+    {
+      "glass": 6
+    },
+    {
+      "glass_pane": 16
+    }
+  ],
+  "golden_apple": [
+    {
+      "apple": 1,
+      "gold_ingot": 8
+    },
+    {
+      "golden_apple": 1
+    }
+  ],
+  "golden_axe": [
+    {
+      "gold_ingot": 3,
+      "stick": 2
+    },
+    {
+      "golden_axe": 1
+    }
+  ],
+  "golden_boots": [
+    {
+      "gold_ingot": 4
+    },
+    {
+      "golden_boots": 1
+    }
+  ],
+  "golden_chestplate": [
+    {
+      "gold_ingot": 8
+    },
+    {
+      "golden_chestplate": 1
+    }
+  ],
+  "golden_helmet": [
+    {
+      "gold_ingot": 5
+    },
+    {
+      "golden_helmet": 1
+    }
+  ],
+  "golden_hoe": [
+    {
+      "gold_ingot": 2,
+      "stick": 2
+    },
+    {
+      "golden_hoe": 1
+    }
+  ],
+  "golden_leggings": [
+    {
+      "gold_ingot": 7
+    },
+    {
+      "golden_leggings": 1
+    }
+  ],
+  "golden_pickaxe": [
+    {
+      "gold_ingot": 3,
+      "stick": 2
+    },
+    {
+      "golden_pickaxe": 1
+    }
+  ],
+  "golden_shovel": [
+    {
+      "gold_ingot": 1,
+      "stick": 2
+    },
+    {
+      "golden_shovel": 1
+    }
+  ],
+  "golden_sword": [
+    {
+      "gold_ingot": 2,
+      "stick": 1
+    },
+    {
+      "golden_sword": 1
+    }
+  ],
+  "iron_axe": [
+    {
+      "iron_ingot": 3,
+      "stick": 2
+    },
+    {
+      "iron_axe": 1
+    }
+  ],
+  "iron_bars": [
+    {
+      "iron_ingot": 6
+    },
+    {
+      "iron_bars": 16
+    }
+  ],
+  "iron_boots": [
+    {
+      "iron_ingot": 4
+    },
+    {
+      "iron_boots": 1
+    }
+  ],
+  "iron_chestplate": [
+    {
+      "iron_ingot": 8
+    },
+    {
+      "iron_chestplate": 1
+    }
+  ],
+  "iron_helmet": [
+    {
+      "iron_ingot": 5
+    },
+    {
+      "iron_helmet": 1
+    }
+  ],
+  "iron_hoe": [
+    {
+      "iron_ingot": 2,
+      "stick": 2
+    },
+    {
+      "iron_hoe": 1
+    }
+  ],
+  "iron_leggings": [
+    {
+      "iron_ingot": 7
+    },
+    {
+      "iron_leggings": 1
+    }
+  ],
+  "iron_pickaxe": [
+    {
+      "iron_ingot": 3,
+      "stick": 2
+    },
+    {
+      "iron_pickaxe": 1
+    }
+  ],
+  "iron_shovel": [
+    {
+      "iron_ingot": 1,
+      "stick": 2
+    },
+    {
+      "iron_shovel": 1
+    }
+  ],
+  "iron_sword": [
+    {
+      "iron_ingot": 2,
+      "stick": 1
+    },
+    {
+      "iron_sword": 1
+    }
+  ],
+  "ladder": [
+    {
+      "stick": 7
+    },
+    {
+      "ladder": 3
+    }
+  ],
+  "leather_boots": [
+    {
+      "leather": 4
+    },
+    {
+      "leather_boots": 1
+    }
+  ],
+  "leather_chestplate": [
+    {
+      "leather": 8
+    },
+    {
+      "leather_chestplate": 1
+    }
+  ],
+  "leather_helmet": [
+    {
+      "leather": 5
+    },
+    {
+      "leather_helmet": 1
+    }
+  ],
+  "leather_leggings": [
+    {
+      "leather": 7
+    },
+    {
+      "leather_leggings": 1
+    }
+  ],
+  "lever": [
+    {
+      "cobblestone": 1,
+      "stick": 1
+    },
+    {
+      "lever": 1
+    }
+  ],
+  "minecart_chest": [
+    {
+      "minecart": 1,
+      "chest": 1
+    },
+    {
+      "minecart_chest": 1
+    }
+  ],
+  "minecart_furnace": [
+    {
+      "minecart": 1,
+      "furnace": 1
+    },
+    {
+      "minecart_furnace": 1
+    }
+  ],
+  "paper": [
+    {
+      "sugar_cane": 3
+    },
+    {
+      "paper": 3
+    }
+  ],
+  "powered_rail": [
+    {
+      "gold_ingot": 6,
+      "stick": 1,
+      "redstone": 1
+    },
+    {
+      "powered_rail": 6
+    }
+  ],
+  "redstone_torch": [
+    {
+      "redstone": 1,
+      "stick": 1
+    },
+    {
+      "redstone_torch": 1
+    }
+  ],
+  "shears": [
+    {
+      "iron_ingot": 2
+    },
+    {
+      "shears": 1
+    }
+  ],
+  "sign": [
+    {
+      "stick": 1,
+      "tag:planks": 6
+    },
+    {
+      "sign": 3
+    }
+  ],
+  "stone_axe": [
+    {
+      "cobblestone": 3,
+      "stick": 2
+    },
+    {
+      "stone_axe": 1
+    }
+  ],
+  "stone_hoe": [
+    {
+      "cobblestone": 2,
+      "stick": 2
+    },
+    {
+      "stone_hoe": 1
+    }
+  ],
+  "stone_pickaxe": [
+    {
+      "cobblestone": 3,
+      "stick": 2
+    },
+    {
+      "stone_pickaxe": 1
+    }
+  ],
+  "stone_pressure_plate": [
+    {
+      "stone": 2
+    },
+    {
+      "stone_pressure_plate": 1
+    }
+  ],
+  "stone_shovel": [
+    {
+      "cobblestone": 1,
+      "stick": 2
+    },
+    {
+      "stone_shovel": 1
+    }
+  ],
+  "stone_slab": [
+    {
+      "cobblestone": 3
+    },
+    {
+      "stone_slab": 6
+    }
+  ],
+  "stone_stairs": [
+    {
+      "cobblestone": 6
+    },
+    {
+      "stone_stairs": 4
+    }
+  ],
+  "stone_sword": [
+    {
+      "cobblestone": 2,
+      "stick": 1
+    },
+    {
+      "stone_sword": 1
+    }
+  ],
+  "trapdoor": [
+    {
+      "tag:planks": 6
+    },
+    {
+      "trapdoor": 2
+    }
+  ],
+  "wooden_axe": [
+    {
+      "stick": 2,
+      "tag:planks": 3
+    },
+    {
+      "wooden_axe": 1
+    }
+  ],
+  "wooden_door": [
+    {
+      "tag:planks": 6
+    },
+    {
+      "wooden_door": 3
+    }
+  ],
+  "wooden_hoe": [
+    {
+      "stick": 2,
+      "tag:planks": 2
+    },
+    {
+      "wooden_hoe": 1
+    }
+  ],
+  "wooden_pickaxe": [
+    {
+      "stick": 2,
+      "tag:planks": 3
+    },
+    {
+      "wooden_pickaxe": 1
+    }
+  ],
+  "wooden_pressure_plate": [
+    {
+      "tag:planks": 2
+    },
+    {
+      "wooden_pressure_plate": 1
+    }
+  ],
+  "wooden_shovel": [
+    {
+      "stick": 2,
+      "tag:planks": 1
+    },
+    {
+      "wooden_shovel": 1
+    }
+  ],
+  "wooden_sword": [
+    {
+      "stick": 1,
+      "tag:planks": 2
+    },
+    {
+      "wooden_sword": 1
+    }
+  ],
+  "iron_door": [
+    {
+      "iron_ingot": 6
+    },
+    {
+      "iron_door": 3
+    }
+  ],
+  "blaze_powder": [
+    {
+      "blaze_rod": 1
+    },
+    {
+      "blaze_powder": 2
+    }
+  ]
+}
